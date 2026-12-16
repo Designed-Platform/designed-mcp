@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "org.designed/mcp",
+  "title": "Designed.org",
+  "description": "Design jobs, pay, mentors, free lessons, events and news from Designed.org. Read-only, free account.",
+  "version": "1.0.0",
+  "websiteUrl": "https://designed.org/mcp",
+  "repository": {
+    "url": "https://github.com/Designed-Platform/designed-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.designed.org/mcp"
+    }
+  ]
+}

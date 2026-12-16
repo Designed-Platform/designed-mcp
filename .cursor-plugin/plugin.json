@@ -1,0 +1,14 @@
+{
+  "name": "designed",
+  "displayName": "Designed.org",
+  "version": "1.0.0",
+  "description": "Find design jobs, pay, mentors, free lessons, events and news from Designed.org, a nonprofit community for designers. Read-only. A free Designed.org account is required.",
+  "author": { "name": "Designed.org" },
+  "homepage": "https://designed.org/mcp",
+  "repository": "https://github.com/Designed-Platform/designed-mcp",
+  "license": "MIT",
+  "keywords": ["design", "jobs", "careers", "salaries", "ux", "product-design", "hiring", "mentors", "learning"],
+  "logo": "assets/logo.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

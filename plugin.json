@@ -1,0 +1,36 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "designed",
+  "version": "1.0.0",
+  "description": "Find design jobs, pay, mentors, free lessons, events and news from Designed.org, a nonprofit community for designers. Read-only. A free Designed.org account is required.",
+  "author": { "name": "Designed.org", "url": "https://designed.org" },
+  "homepage": "https://designed.org/mcp",
+  "repository": "https://github.com/Designed-Platform/designed-mcp",
+  "license": "MIT",
+  "keywords": ["design", "jobs", "careers", "salaries", "ux", "product-design", "hiring", "mentors", "learning"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Designed.org",
+        "shortDescription": "Jobs, mentors and learning",
+        "longDescription": "Designed.org is a nonprofit community for designers. Search its job board by specialty, level and place, read a full listing, look up the companies that are hiring, see which design roles are in demand, and compare published pay figures for 17 design roles. Find a volunteer mentor, a learning path or a video for a skill you want, and the design events, news, podcasts, communities and volunteer projects worth your time.\n\nFor designers at any stage, and for anyone hiring or advising them. You sign in with a free Designed.org account. The plugin only reads information that is public on designed.org: it cannot apply to a job, send a message or change anything in your account.",
+        "developerName": "Designed.org",
+        "category": "Productivity",
+        "capabilities": ["Search design jobs", "Read a job listing", "Look up design employers", "Compare design pay", "See hiring trends", "Find a design mentor", "Plan how to learn a skill", "Find design events and news"],
+        "websiteURL": "https://designed.org/mcp",
+        "supportURL": "https://designed.org/help",
+        "privacyPolicyURL": "https://designed.org/legal/privacy-policy",
+        "termsOfServiceURL": "https://designed.org/legal/terms-of-service",
+        "defaultPrompt": [
+          "Find remote senior product design jobs posted this week.",
+          "What do UX researchers get paid?",
+          "Find me a mentor who moved from graphic to product design."
+        ],
+        "brandColor": "#6F4399",
+        "brandColorDark": "#F0436B",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

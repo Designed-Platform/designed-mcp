@@ -1,0 +1,14 @@
+{
+  "name": "designed-org",
+  "owner": { "name": "Designed.org", "url": "https://designed.org" },
+  "description": "Designed.org's plugin for AI assistants.",
+  "plugins": [
+    {
+      "name": "designed",
+      "source": "./",
+      "description": "Find design jobs, pay, mentors, free lessons, events and news from Designed.org, a nonprofit community for designers.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

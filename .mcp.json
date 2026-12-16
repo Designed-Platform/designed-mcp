@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "designed": {
+      "type": "http",
+      "url": "https://api.designed.org/mcp"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "designed",
+  "version": "1.0.0",
+  "description": "Find design jobs, pay, mentors, free lessons, events and news from Designed.org, a nonprofit community for designers.",
+  "mcpServers": {
+    "designed": {
+      "url": "https://api.designed.org/mcp",
+      "type": "http"
+    }
+  }
+}

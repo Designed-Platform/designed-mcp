@@ -1,0 +1,12 @@
+{
+  "name": "designed-org",
+  "interface": { "displayName": "Designed.org" },
+  "plugins": [
+    {
+      "name": "designed",
+      "source": { "source": "url", "url": "https://github.com/Designed-Platform/designed-mcp.git" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}
