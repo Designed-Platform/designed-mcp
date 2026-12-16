@@ -83,22 +83,23 @@ Steps for each one are at [designed.org/mcp](https://designed.org/mcp).
 
 ## For maintainers
 
-The repository root is the plugin, so every assistant reads the same `skills/` folder.
+The repository root is the plugin for every assistant but Claude, and `skills/` is the one to edit. Claude's plugin is the `claude/` folder: its directory accepts a folder with nothing but the plugin in it, so `claude/skills/` is a copy.
 
 | File | Read by |
 |---|---|
 | `plugin.json`, `mcp.json` | The [Agent Plugins](https://agent-plugins.org) standard: Codex, ChatGPT, VS Code, Antigravity, Devin |
-| `.claude-plugin/`, `.mcp.json` | Claude Code and Copilot CLI |
+| `claude/` | Claude (submit this folder to its directory) |
+| `.claude-plugin/marketplace.json` | Claude Code and Copilot CLI, to find `claude/` |
 | `.cursor-plugin/plugin.json` | Cursor |
 | `.agents/plugins/marketplace.json` | Codex |
 | `gemini-extension.json` | Gemini CLI |
 | `server.json` | The MCP Registry |
 
-- `node scripts/check.mjs` checks that the manifests agree and the skills name real tools.
+- `node scripts/check.mjs` checks that the manifests agree and the skills name real tools. After editing a skill, run it with `--sync` to copy it into `claude/`.
 - `node scripts/links.mjs` prints every install link and command.
-- `claude plugin validate --strict --profile directory .` and `gemini extensions validate .` are the vendors' own checks.
+- `claude plugin validate --strict --profile directory ./claude` and `gemini extensions validate .` are the vendors' own checks.
 
-To release, change the version in `plugin.json`, `.claude-plugin/plugin.json`, `.cursor-plugin/plugin.json`, `gemini-extension.json` and `server.json`, then run the checks.
+To release, change the version in `plugin.json`, `claude/.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `.cursor-plugin/plugin.json`, `gemini-extension.json` and `server.json`, then run the checks.
 
 ### Where each route is documented
 

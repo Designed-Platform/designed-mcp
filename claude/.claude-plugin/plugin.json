@@ -8,7 +8,7 @@
   "repository": "https://github.com/Designed-Platform/designed-mcp",
   "license": "MIT",
   "keywords": ["design", "jobs", "careers", "salaries", "ux", "product-design", "hiring", "mentors", "learning"],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://designed.org/mcp",
   "supportUrl": "https://designed.org/help",
   "privacyPolicyUrl": "https://designed.org/legal/privacy-policy",
